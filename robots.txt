@@ -3,4 +3,4 @@ Disallow: /admin/
 Disallow: /private/
 Allow: /
 
-Sitemap: https://educationxe.pro/sitemap.xml
+Sitemap: https://questduki.pro/sitemap.xml

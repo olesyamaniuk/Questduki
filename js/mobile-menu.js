@@ -1,8 +1,8 @@
 document.addEventListener("DOMContentLoaded", () => {
   const menuBtnRef = document.querySelector("[data-menu-button]");
-  const navListRef = document.querySelector(".u-f-navigation-list");
-  const headerRef = document.querySelector(".u-f-header");
-  const navigationRef = document.querySelector(".u-f-navigation");
+  const navListRef = document.querySelector(".u-c-navigation-list");
+  const headerRef = document.querySelector(".u-c-header");
+  const navigationRef = document.querySelector(".u-c-navigation");
 
   menuBtnRef.addEventListener("click", () => {
     menuBtnRef.classList.toggle("is-open");
@@ -11,7 +11,7 @@ document.addEventListener("DOMContentLoaded", () => {
     navigationRef.classList.toggle("is-open");
   });
 
-  document.querySelectorAll(".u-f-navigation-link").forEach((n) =>
+  document.querySelectorAll(".u-c-navigation-link").forEach((n) =>
     n.addEventListener("click", () => {
       navListRef.classList.remove("is-open");
       menuBtnRef.classList.remove("is-open");
